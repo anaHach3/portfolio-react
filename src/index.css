@@ -1,0 +1,9 @@
+@import "tailwindcss";
+/* cadastro das cores, para não precisar repeti-las no projeto */
+
+@theme { 
+  --color-vermelho: #dc2d2d;
+  --color-turquesa: #4de5d3;
+  --color-amarelo: #ecb91a;
+  --color-fundo: #e8e8e8;
+}
