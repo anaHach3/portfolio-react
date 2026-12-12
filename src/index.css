@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Imperial+Script&family=Inclusive+Sans&display=swap");
 @import "tailwindcss";
 /* cadastro das cores, para não precisar repeti-las no projeto */
 
@@ -6,4 +7,8 @@
   --color-turquesa: #4de5d3;
   --color-amarelo: #ecb91a;
   --color-fundo: #e8e8e8;
+
+    --font-sans: "Inclusive Sans", sans-serif;
+  --font-titulo: "Anton", sans-serif;
+  --font-script: "Imperial Script", cursive;
 }

@@ -10,7 +10,7 @@ const links = [
 
 export default function Header() {
   return (
-    <header className="bg-vermelho text-white flex items-center justify-between px-8 py-5">
+    <header className="font-titulo bg-vermelho text-white flex items-center justify-between px-8 py-5">
       <span className="font-bold text-xl">Portfólio da Ana</span>
       <nav className="flex gap-8">
         {links.map((l) => (
