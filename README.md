@@ -1,16 +1,24 @@
-# React + Vite
+# Portfólio - Ana Clara Machado Guimarães
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Portfólio feito em React para apresentar meus projetos.
 
-Currently, two official plugins are available:
+## Tecnologias
+- React (Vite)
+- Tailwind CSS
+- React Router
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Como rodar
+npm install
+npm run dev
 
-## React Compiler
+## Estrutura de pastas
+- `components/`: peças reutilizáveis (Header, Footer, Card, Button)
+- `pages/`: as páginas (Home, Sobre, Projetos)
+- `services/`: busca de dados (api.js)
+- `contexts/`: tema claro/escuro
+- `hooks/`: hook useTheme
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Reflexão
+**Qual a importância de separar as páginas (pages) dos componentes reutilizáveis (components) e da lógica de API (services) em um projeto React que está crescendo?**
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Separar o projeto em pastas deixa cada coisa no seu lugar. Os componentes (components) são as peças reutilizáveis, como o Header, o Footer e o Card. Escreve eles uma vez e pode ser usado em vários lugares, e se eu mudar o Card, todos os projetos mudam juntos. As páginas (pages) só montam a tela juntando essas peças. A lógica de API (services) fica separada, então a página não precisa saber de onde vêm os dados: se um dia o projetos.json virar uma API de verdade, só preciso mudar o api.js. Se estivesse tudo misturado, o código ficaria repetido e difícil de achar, e qualquer conserto poderia quebrar outra parte. Conforme o projeto cresce, essa organização facilita encontrar, corrigir e reaproveitar o código.
