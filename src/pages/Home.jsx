@@ -6,7 +6,7 @@ export default function Home() {
     <div className="max-w-4xl mx-auto flex flex-col items-center gap-10">
       <section className="text-center">
         <h1 className="font-script text-8xl">Portfólio</h1>
-        <p className="text-gray-700 text-sm mt-2 max-w-sm mx-auto">
+        <p className="text-suave text-sm mt-2 max-w-sm mx-auto">
           Esse é um ambiente para me conhecer e conhecer os projetos que já trabalhei
         </p>
       </section>

@@ -18,7 +18,7 @@ export default function Projetos() {
     <div className="max-w-5xl mx-auto">
       <div className="flex flex-col sm:flex-row sm:items-end gap-2 sm:gap-6 mb-8">
         <h1 className="font-script text-8xl">Projetos</h1>
-        <p className="text-gray-700 pb-4">
+        <p className="text-suave pb-4">
           Alguns dos projetos que trabalhei recentemente
         </p>
       </div>

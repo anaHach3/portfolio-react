@@ -37,7 +37,7 @@ export default function Sobre() {
 
           <div>
             <h1 className="font-script text-8xl">Sobre mim</h1>
-            <p className="text-gray-700 mt-3">
+            <p className="text-suave mt-3">
               Sou estudante do primeiro período de análise e desenvolvimento de
               sistemas. Atualmente sou diretora de arte e design e vice diretora
               científica da LAG (Liga Acadêmica de Games). Sou ilustradora a 6

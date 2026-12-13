@@ -1,6 +1,5 @@
 import { NavLink } from 'react-router-dom'
-/* Navlink- link do react router que sabe qual página está ativa
-troca de páginas sem recarregar e destaca em que página está */
+import { useTheme } from '../hooks/useTheme'
 
 const links = [
   { to: '/', label: 'Home' },
@@ -9,10 +8,12 @@ const links = [
 ]
 
 export default function Header() {
+  const { tema, alternarTema } = useTheme()
+
   return (
     <header className="font-titulo bg-vermelho text-white flex items-center justify-between px-8 py-5">
       <span className="font-bold text-xl">Portfólio da Ana</span>
-      <nav className="flex gap-8">
+      <nav className="flex items-center gap-8">
         {links.map((l) => (
           <NavLink
             key={l.to}
@@ -25,6 +26,14 @@ export default function Header() {
             {l.label}
           </NavLink>
         ))}
+
+        <button
+          onClick={alternarTema}
+          aria-label="Alternar tema"
+          className="text-xl cursor-pointer"
+        >
+          {tema === 'claro' ? '🌙' : '☀️'}
+        </button>
       </nav>
     </header>
   )

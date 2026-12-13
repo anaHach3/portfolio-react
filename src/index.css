@@ -1,14 +1,30 @@
 @import url("https://fonts.googleapis.com/css2?family=Anton&family=Imperial+Script&family=Inclusive+Sans&display=swap");
 @import "tailwindcss";
-/* cadastro das cores, para não precisar repeti-las no projeto */
 
-@theme { 
+:root {
+  --fundo: #e8e8e8;
+  --texto: #111111;
+  --texto-suave: #374151;
+}
+
+.dark {
+  --fundo: #1c1c22;
+  --texto: #f2f2f2;
+  --texto-suave: #b8b8c2;
+}
+
+@theme {
   --color-vermelho: #dc2d2d;
   --color-turquesa: #4de5d3;
   --color-amarelo: #ecb91a;
-  --color-fundo: #e8e8e8;
 
-    --font-sans: "Inclusive Sans", sans-serif;
+  --font-sans: "Inclusive Sans", sans-serif;
   --font-titulo: "Anton", sans-serif;
   --font-script: "Imperial Script", cursive;
+}
+
+@theme inline {
+  --color-fundo: var(--fundo);
+  --color-texto: var(--texto);
+  --color-suave: var(--texto-suave);
 }
