@@ -30,6 +30,9 @@ export default function Home() {
       </section>
 
       <section className="w-full">
+        <p className="text-vermelho font-titulo uppercase text-sm tracking-wide">
+          Projeto em destaque
+        </p>
         <h2 className="font-titulo text-4xl mb-3">Incolor</h2>
         <img
           src={capaIncolor}

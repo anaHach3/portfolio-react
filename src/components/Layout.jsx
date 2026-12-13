@@ -7,7 +7,7 @@ export default function Layout() {
   return (
     <div className="min-h-screen flex flex-col bg-fundo">
       <Header />
-      <main className="flex-1 p-8">
+      <main className="flex-1 px-8 pt-16 pb-8">
         <Outlet />
       </main>
       <Footer />

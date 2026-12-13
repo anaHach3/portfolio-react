@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "titulo": "Incolor",
+    "imagem": "/projetos/incolor.jpeg",
+    "descricao": "Projeto para uma gamejam, com o tema “Impressão”, realizado durante uma semana, pelo grupo do projeto. Utilizando a Godot..."
+  },
+  {
+    "id": 2,
+    "titulo": "Sistema de RPG em POO",
+    "imagem": "/projetos/rpg.png",
+    "descricao": "Um pequeno sistema de RPG em POO, utilizando de classes abstratas, heranças, polimorfismo..."
+  },
+  {
+    "id": 3,
+    "titulo": "Breakout",
+    "imagem": "/projetos/breakout.png",
+    "descricao": "Projeto em andamento. É um jogo investigativo point-and-click com temática de horror cósmico, em que o objetivo do protagonista é...."
+  }
+]
